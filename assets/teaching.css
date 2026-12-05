@@ -15,7 +15,10 @@
   overflow: hidden;
 }
 .course-behavior .course-banner { background: linear-gradient(110deg, #ffe6b7, #ffc4cf); }
-.course-research .course-banner { background: linear-gradient(110deg, #c9f4e7, #ccdfff); }
+.course-research .course-banner {
+  flex-wrap: wrap;
+  background: linear-gradient(110deg, #c9f4e7, #ccdfff);
+}
 .course-code {
   flex: none;
   padding: .22rem .56rem;
@@ -98,9 +101,12 @@
   line-height: 1;
 }
 .survey-visual {
-  flex-basis: 15rem;
-  grid-template-columns: minmax(0, 3fr) minmax(0, 5fr) minmax(0, 3fr);
-  gap: .5rem;
+  flex-basis: 16rem;
+  grid-template-columns: 2.25rem 3.5rem minmax(0, 1fr);
+  gap: .45rem;
+  height: auto;
+  min-height: 6rem;
+  margin-inline-start: auto;
 }
 .survey-sheet, .survey-chart {
   height: 4.5rem;
@@ -155,42 +161,32 @@
 .survey-chart span:nth-child(2) { height: 59%; background: #3d79db; }
 .survey-chart span:nth-child(3) { height: 47%; background: #ec9f2c; }
 .survey-chart span:nth-child(4) { height: 83%; background: #8956cb; }
-.llm-bubble {
-  position: relative;
-  justify-self: start;
+.ai-chat {
   display: grid;
-  place-items: center;
-  gap: .25rem;
-  width: min(100%, 3.5rem);
-  min-width: max-content;
-  padding: .35rem .28rem .55rem;
-  border: 1px solid #8864c7;
-  border-radius: .5rem;
-  background: #f4ecff;
-  color: #542c96;
+  gap: .3rem;
+  width: 100%;
+  padding: .38rem;
+  border: 1px solid #9cace5;
+  border-radius: .56rem;
+  background: #fff;
   font-size: .8125rem;
-  font-weight: 750;
-  line-height: 1;
-  transform: translateY(-.55rem);
+  line-height: 1.25;
 }
-.llm-bubble::before {
-  content: "";
-  position: absolute;
-  bottom: -.23rem;
-  left: .55rem;
-  width: .38rem;
-  height: .38rem;
-  border-right: 1px solid #8864c7;
-  border-bottom: 1px solid #8864c7;
-  background: inherit;
-  transform: rotate(45deg);
+.chat-message {
+  max-width: 95%;
+  padding: .28rem .4rem;
+  border-radius: .45rem;
 }
-.llm-bubble::after {
-  content: "";
-  width: 80%;
-  height: .2rem;
-  border-radius: 1rem;
-  background: #b799ed;
+.chat-message strong { display: block; }
+.chat-prompt {
+  justify-self: end;
+  border-end-end-radius: .12rem;
+  background: #dceaff;
+}
+.chat-reply {
+  justify-self: start;
+  border-end-start-radius: .12rem;
+  background: #f0e5fd;
 }
 .course-content { padding: clamp(1.1rem, 3vw, 1.5rem); }
 .course-content h3 { font-size: 1.37rem; }
