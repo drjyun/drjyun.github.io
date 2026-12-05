@@ -1,0 +1,152 @@
+:root {
+  color-scheme: light;
+  --rule: #e0e3e7;
+  --panel: #f6f7f8;
+  font: 100% / 1.6 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #000;
+  background: #fff;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: inherit; text-underline-offset: .2em; }
+a:hover { text-decoration-thickness: .12em; }
+:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+h1, h2, h3 { line-height: 1.2; }
+h1 { margin: 0 0 1rem; font-size: clamp(2.25rem, 5vw, 3rem); letter-spacing: -.045em; }
+h2 { margin: 0 0 .4rem; font-size: 1.42rem; letter-spacing: -.025em; }
+h3 { margin: 0 0 .4rem; font-size: 1.12rem; }
+p { margin: 0 0 1rem; }
+.shell { width: min(100% - 2.5rem, 56rem); margin-inline: auto; }
+.skip-link {
+  position: absolute;
+  top: .5rem;
+  left: .75rem;
+  z-index: 2;
+  padding: .4rem .75rem;
+  background: #fff;
+  transform: translateY(-200%);
+}
+.skip-link:focus { transform: none; }
+
+.site-header { border-bottom: 1px solid var(--rule); }
+.masthead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .35rem 1.25rem;
+  padding-block: .8rem;
+}
+.brand { font-weight: 700; text-decoration: none; }
+.masthead nav { display: flex; flex-wrap: wrap; gap: .2rem 1.35rem; align-items: center; }
+.masthead nav a {
+  padding-block: .36rem;
+  font-size: 1.125rem;
+  text-decoration: none;
+}
+.masthead nav a:hover,
+.masthead nav a[aria-current="page"] { text-decoration: underline; }
+
+.home {
+  text-align: center;
+  padding-block: clamp(3rem, 7vw, 4.6rem) clamp(3rem, 7vw, 4.75rem);
+}
+.portrait {
+  display: block;
+  width: 11rem;
+  height: 13rem;
+  margin: 0 auto 1.35rem;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 52%;
+  background: var(--panel);
+}
+.bio { max-width: 39rem; margin-inline: auto; }
+.bio p { margin-bottom: .65rem; }
+.profiles {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .55rem;
+  margin: 1.5rem 0 1.1rem;
+  padding: 0;
+  list-style: none;
+}
+.profiles a {
+  display: inline-flex;
+  align-items: center;
+  gap: .42rem;
+  min-height: 2.5rem;
+  padding: .44rem .85rem;
+  border: 1px solid var(--rule);
+  border-radius: .4rem;
+  background: var(--panel);
+  font-size: .9375rem;
+  text-decoration: none;
+}
+.profiles a:hover { border-color: currentColor; background: #fff; }
+.profiles img {
+  display: block;
+  width: 1.125rem;
+  height: 1.125rem;
+  object-fit: contain;
+}
+.profiles .profile-wordmark { width: 2.55rem; height: 1.3rem; }
+.email { margin: 0; }
+.site-footer {
+  border-top: 1px solid var(--rule);
+  text-align: center;
+  padding: 1.25rem 0 2rem;
+}
+
+.content { padding-block: 3rem 3.5rem; }
+.intro { max-width: 42rem; }
+.section { margin-top: 2.5rem; }
+.research-meta,
+.feedback-meta,
+figcaption { font-size: .9375rem; }
+.group-heading > header { margin-bottom: .9rem; }
+.link-row,
+.paper-links { display: flex; flex-wrap: wrap; gap: .15rem .9rem; }
+.paper-links { margin-top: .25rem; font-size: .9375rem; }
+.research-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .35rem .8rem;
+  padding-block: 1rem;
+  border-top: 1px solid var(--rule);
+}
+.research-item > div { flex: 1 1 24rem; }
+.research-item > .research-year { flex: 0 0 3.15rem; font-size: .875rem; }
+.journal-name { font-style: italic; font-weight: 700; }
+.status {
+  margin-inline-start: auto;
+  border: 1px solid var(--rule);
+  border-radius: .35rem;
+  padding: .13rem .5rem;
+  font-size: .875rem;
+  background: var(--panel);
+}
+.teaching-intro { max-width: 44rem; }
+.section-kicker, .course-code { font-size: .875rem; }
+.section-kicker { margin-bottom: .3rem; }
+.course-grid, .feedback-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+.course-card, .feedback-card { padding: 1.15rem; border: 1px solid var(--rule); border-radius: .4rem; }
+.course-card p { margin: .5rem 0 0; }
+.feedback-block { margin-top: 2.5rem; }
+.feedback-card { margin: 0; }
+blockquote { margin: 0 0 .7rem; }
+
+@media (max-width: 36rem) {
+  .shell { width: calc(100% - 2rem); }
+  .masthead { padding-block: .65rem; }
+  .masthead nav { column-gap: .95rem; }
+  .content { padding-block: 2rem 2.75rem; }
+  .course-grid, .feedback-grid { grid-template-columns: 1fr; }
+  .research-item > .research-year { flex-basis: auto; }
+  .research-item > div:not(.research-year) { flex-basis: 100%; }
+}
+
+.takeaway { margin: .55rem 0 .35rem; max-width: 38rem; }
