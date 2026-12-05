@@ -101,8 +101,7 @@ p { margin: 0 0 1rem; }
 .intro { max-width: 42rem; }
 .section { margin-top: 2.5rem; }
 .research-meta,
-.feedback-meta,
-figcaption { font-size: .9375rem; }
+.feedback-meta { font-size: .9375rem; }
 .group-heading > header { margin-bottom: .9rem; }
 .link-row,
 .paper-links { display: flex; flex-wrap: wrap; gap: .15rem .9rem; }
@@ -126,6 +125,12 @@ figcaption { font-size: .9375rem; }
   font-size: .875rem;
   background: var(--panel);
 }
+.status.revision {
+  background: #eaf2ff;
+  border-color: #b9cff4;
+  color: #17418b;
+  font-weight: 700;
+}
 .teaching-intro { max-width: 44rem; }
 .section-kicker, .course-code { font-size: .875rem; }
 .section-kicker { margin-bottom: .3rem; }
@@ -145,5 +150,3 @@ blockquote { margin: 0 0 .7rem; }
   .research-item > .research-year { flex-basis: auto; }
   .research-item > div:not(.research-year) { flex-basis: 100%; }
 }
-
-.takeaway { margin: .55rem 0 .35rem; max-width: 38rem; }
