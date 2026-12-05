@@ -97,7 +97,11 @@
   font-size: .74rem;
   line-height: 1;
 }
-.survey-visual { grid-template-columns: minmax(0, 3fr) minmax(0, 5fr); gap: .35rem; }
+.survey-visual {
+  flex-basis: 15rem;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 5fr) minmax(0, 3fr);
+  gap: .5rem;
+}
 .survey-sheet, .survey-chart {
   height: 4.5rem;
   border: 1px solid #78a5b9;
@@ -151,6 +155,43 @@
 .survey-chart span:nth-child(2) { height: 59%; background: #3d79db; }
 .survey-chart span:nth-child(3) { height: 47%; background: #ec9f2c; }
 .survey-chart span:nth-child(4) { height: 83%; background: #8956cb; }
+.llm-bubble {
+  position: relative;
+  justify-self: start;
+  display: grid;
+  place-items: center;
+  gap: .25rem;
+  width: min(100%, 3.5rem);
+  min-width: max-content;
+  padding: .35rem .28rem .55rem;
+  border: 1px solid #8864c7;
+  border-radius: .5rem;
+  background: #f4ecff;
+  color: #542c96;
+  font-size: .8125rem;
+  font-weight: 750;
+  line-height: 1;
+  transform: translateY(-.55rem);
+}
+.llm-bubble::before {
+  content: "";
+  position: absolute;
+  bottom: -.23rem;
+  left: .55rem;
+  width: .38rem;
+  height: .38rem;
+  border-right: 1px solid #8864c7;
+  border-bottom: 1px solid #8864c7;
+  background: inherit;
+  transform: rotate(45deg);
+}
+.llm-bubble::after {
+  content: "";
+  width: 80%;
+  height: .2rem;
+  border-radius: 1rem;
+  background: #b799ed;
+}
 .course-content { padding: clamp(1.1rem, 3vw, 1.5rem); }
 .course-content h3 { font-size: 1.37rem; }
 .course-card .course-question { margin: .38rem 0 .75rem; font-weight: 650; }

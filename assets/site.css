@@ -125,6 +125,12 @@ p { margin: 0 0 1rem; }
   font-size: .875rem;
   background: var(--panel);
 }
+.status.accepted {
+  background: #e9f7ed;
+  border-color: #add5b7;
+  color: #176334;
+  font-weight: 700;
+}
 .status.revision {
   background: #eaf2ff;
   border-color: #b9cff4;
