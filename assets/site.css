@@ -74,25 +74,22 @@ p { margin: 0 0 1rem; }
   list-style: none;
 }
 .profiles a {
-  display: inline-flex;
-  align-items: center;
-  gap: .42rem;
-  min-height: 2.5rem;
-  padding: .44rem .85rem;
+  display: grid;
+  place-items: center;
+  inline-size: 3.25rem;
+  aspect-ratio: 1;
   border: 1px solid var(--rule);
-  border-radius: .4rem;
+  border-radius: 50%;
   background: var(--panel);
-  font-size: .9375rem;
-  text-decoration: none;
 }
 .profiles a:hover { border-color: currentColor; background: #fff; }
 .profiles img {
   display: block;
-  width: 1.125rem;
-  height: 1.125rem;
+  width: 1.5rem;
+  height: 1.5rem;
   object-fit: contain;
 }
-.profiles .profile-wordmark { width: 2.55rem; height: 1.3rem; }
+.profiles .profile-wordmark { width: 2.25rem; height: 1.3rem; }
 .email { margin: 0; }
 .site-footer {
   border-top: 1px solid var(--rule);
