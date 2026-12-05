@@ -131,6 +131,13 @@ p { margin: 0 0 1rem; }
   color: #17418b;
   font-weight: 700;
 }
+.status.under-review,
+.status.submitted {
+  background: #fff0f0;
+  border-color: #efb7bd;
+  color: #a31828;
+  font-weight: 700;
+}
 .teaching-intro { max-width: 44rem; }
 .section-kicker, .course-code { font-size: .875rem; }
 .section-kicker { margin-bottom: .3rem; }

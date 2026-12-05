@@ -14,8 +14,8 @@
   padding: 1.15rem;
   overflow: hidden;
 }
-.course-behavior .course-banner { background: #f4e9e2; }
-.course-research .course-banner { background: #e7f0ea; }
+.course-behavior .course-banner { background: linear-gradient(110deg, #ffe6b7, #ffc4cf); }
+.course-research .course-banner { background: linear-gradient(110deg, #c9f4e7, #ccdfff); }
 .course-code {
   flex: none;
   padding: .22rem .56rem;
@@ -43,7 +43,7 @@
   gap: .48rem;
   width: min(100%, 4.2rem);
   height: 5.12rem;
-  border: 1px solid #c2a298;
+  border: 1px solid #dca55b;
   border-radius: .5rem;
   background: #fffaf7;
   transform: rotate(-7deg) translateY(.12rem);
@@ -53,15 +53,15 @@
   width: 55%;
   height: .2rem;
   border-radius: 1rem;
-  background: #dcc9c0;
+  background: #f1ba65;
 }
 .product-package {
   position: relative;
   width: min(60%, 1.75rem);
   height: 2rem;
-  border: 1px solid #aa7f6d;
+  border: 1px solid #b95b1a;
   border-radius: 32% 32% .3rem .3rem;
-  background: linear-gradient(#eaccb7 35%, #f9e9db 35% 70%, #eaccb7 70%);
+  background: linear-gradient(#ffad3e 35%, #fff1c8 35% 70%, #ffad3e 70%);
 }
 .product-package::before {
   content: "";
@@ -69,19 +69,20 @@
   inset: -.28rem 22% auto;
   height: .33rem;
   border-radius: .1rem .1rem 0 0;
-  background: #aa7f6d;
+  background: #b95b1a;
 }
 .product-selected {
   justify-self: start;
-  border-color: #933f4d;
+  border-color: #a82d65;
   box-shadow: 0 .2rem .45rem rgb(103 47 54 / 15%);
   transform: rotate(7deg) translateY(-.15rem);
 }
+.product-selected::after { background: #ed9fc3; }
 .product-selected .product-package {
-  border-color: #9d5b68;
-  background: linear-gradient(#d8939e 35%, #f8e4e8 35% 70%, #d8939e 70%);
+  border-color: #a82d65;
+  background: linear-gradient(#e9569a 35%, #ffdeec 35% 70%, #e9569a 70%);
 }
-.product-selected .product-package::before { background: #9d5b68; }
+.product-selected .product-package::before { background: #a82d65; }
 .product-check {
   position: absolute;
   top: -.35rem;
@@ -91,7 +92,7 @@
   width: 1.15rem;
   height: 1.15rem;
   border-radius: 50%;
-  background: #933f4d;
+  background: #a82d65;
   color: #fff;
   font-size: .74rem;
   line-height: 1;
@@ -99,7 +100,7 @@
 .survey-visual { grid-template-columns: minmax(0, 3fr) minmax(0, 5fr); gap: .35rem; }
 .survey-sheet, .survey-chart {
   height: 4.5rem;
-  border: 1px solid #8ba69a;
+  border: 1px solid #78a5b9;
   border-radius: .42rem;
   background: #f9fcfa;
 }
@@ -121,15 +122,15 @@
 .survey-sheet span::before {
   content: "";
   height: .4rem;
-  border: 1px solid #558371;
+  border: 1px solid #147a70;
   border-radius: .08rem;
 }
-.survey-sheet span:nth-child(2)::before { background: #558371; }
+.survey-sheet span:nth-child(2)::before { background: #147a70; }
 .survey-sheet span::after {
   content: "";
   height: .14rem;
   border-radius: 1rem;
-  background: #b7cdc4;
+  background: #8fd7ce;
 }
 .survey-chart {
   display: grid;
@@ -140,16 +141,16 @@
   width: min(100%, 5.25rem);
   padding: .4rem;
   background:
-    repeating-linear-gradient(to top, #dae8e1 0 1px, transparent 1px .76rem) center / calc(100% - .8rem) calc(100% - .8rem) no-repeat,
+    repeating-linear-gradient(to top, #d3e6f6 0 1px, transparent 1px .76rem) center / calc(100% - .8rem) calc(100% - .8rem) no-repeat,
     #f9fcfa;
   box-shadow: 0 .2rem .45rem rgb(46 93 76 / 12%);
   transform: rotate(6deg);
 }
-.survey-chart span { border-radius: .14rem .14rem 0 0; background: #81ad9a; }
-.survey-chart span:nth-child(1) { height: 35%; }
-.survey-chart span:nth-child(2) { height: 59%; }
-.survey-chart span:nth-child(3) { height: 47%; }
-.survey-chart span:nth-child(4) { height: 83%; background: #437565; }
+.survey-chart span { border-radius: .14rem .14rem 0 0; }
+.survey-chart span:nth-child(1) { height: 35%; background: #14a695; }
+.survey-chart span:nth-child(2) { height: 59%; background: #3d79db; }
+.survey-chart span:nth-child(3) { height: 47%; background: #ec9f2c; }
+.survey-chart span:nth-child(4) { height: 83%; background: #8956cb; }
 .course-content { padding: clamp(1.1rem, 3vw, 1.5rem); }
 .course-content h3 { font-size: 1.37rem; }
 .course-card .course-question { margin: .38rem 0 .75rem; font-weight: 650; }
