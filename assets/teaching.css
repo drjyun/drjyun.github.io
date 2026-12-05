@@ -161,32 +161,22 @@
 .survey-chart span:nth-child(2) { height: 59%; background: #3d79db; }
 .survey-chart span:nth-child(3) { height: 47%; background: #ec9f2c; }
 .survey-chart span:nth-child(4) { height: 83%; background: #8956cb; }
-.ai-chat {
-  display: grid;
-  gap: .3rem;
-  width: 100%;
-  padding: .38rem;
-  border: 1px solid #9cace5;
-  border-radius: .56rem;
-  background: #fff;
-  font-size: .8125rem;
-  line-height: 1.25;
-}
-.chat-message {
-  max-width: 95%;
-  padding: .28rem .4rem;
-  border-radius: .45rem;
-}
-.chat-message strong { display: block; }
-.chat-prompt {
-  justify-self: end;
-  border-end-end-radius: .12rem;
-  background: #dceaff;
-}
-.chat-reply {
+.llm-logos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
   justify-self: start;
-  border-end-start-radius: .12rem;
-  background: #f0e5fd;
+  gap: .3rem;
+}
+.llm-logos img {
+  display: block;
+  width: 1.9rem;
+  height: 1.9rem;
+  padding: .2rem;
+  border: 1px solid #c0cae8;
+  border-radius: .4rem;
+  background: #fff;
+  object-fit: contain;
 }
 .course-content { padding: clamp(1.1rem, 3vw, 1.5rem); }
 .course-content h3 { font-size: 1.37rem; }
